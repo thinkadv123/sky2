@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "SKY Group AI",
+  "description": "Official AI Voice Assistant for SKY Group business units."
+}
